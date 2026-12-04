@@ -9,7 +9,7 @@ class PublicContentController < ApplicationController
 
 
   def show
-    @public_content = JSONModel(:public_content).find(params[:id])
+    redirect_to(:controller => :public_content, :action => :edit, :id => params[:id])
   end
 
 
