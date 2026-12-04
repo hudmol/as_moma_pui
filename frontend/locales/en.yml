@@ -10,5 +10,7 @@ en:
   public_content:
     _plural: Public Content
     _singular: Public Content
-    key: Key
+    key: Content Area
     content: Content
+    home_page_left: Left side of home page
+    home_page_right: Right side of home page

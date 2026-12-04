@@ -4,8 +4,7 @@ class PublicContentController < ApplicationController
                       "view_repository" => [:index, :show]
 
   def index
-# JSONModel(:public_content).all
-    @all_public_content = JSONModel::HTTP.get_json('/public_content')
+    @all_public_content = JSONModel(:public_content).all
   end
 
 

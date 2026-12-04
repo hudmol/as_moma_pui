@@ -20,6 +20,8 @@
         <thead>
           <tr>
             <th class="col"><%= I18n.t('public_content.key') %></th>
+            <th class="col">Content length</th>
+            <th class="col">Published?</th>
             <th class="col"></th>
           </tr>
         </thead>
@@ -27,11 +29,13 @@
         <tbody>
           <% @all_public_content.each do |public_content| %>
             <tr>
-              <td><%= public_content['key'] %></td>
+              <td><%= I18n.t('public_content.' + public_content.key) %></td>
+              <td><%= public_content.content.bytesize %> bytes</td>
+              <td><%= I18n.t('boolean.' + public_content.publish.to_s) %></td>
 
               <td class="table-record-actions">
                 <div class="btn-group">
-                  <%= link_to I18n.t("actions.edit"), {:controller => :resolver, :action => :resolve_edit, :uri => public_content['uri']}, :class => "btn btn-sm btn-primary" %>
+                  <%= link_to I18n.t("actions.edit"), {:controller => :public_content, :action => :edit, :id => public_content.id}, :class => "btn btn-sm btn-primary" %>
                 </div>
               </td>
 
