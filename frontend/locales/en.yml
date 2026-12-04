@@ -11,6 +11,8 @@ en:
     _plural: Public Content
     _singular: Public Content
     key: Content Area
+    publish: Published?
+    length: Content Length
     content: Content
     home_page_left: Left side of home page
     home_page_right: Right side of home page
