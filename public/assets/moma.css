@@ -1,0 +1,264 @@
+@font-face {
+  font-family: "Mallory";
+  src: url("/assets/MoMA Sans-Bold.otf") format("otf");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Mallory";
+  src: url("/assets/MoMA Sans-Regular.otf") format("otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: #000000;
+  font-family: "MoMA Sans", sans-serif;
+  font-weight: bold;
+}
+
+body {
+  font-family: "MoMA Sans", sans-serif;
+}
+
+.top-bar {
+  background: #ffffff !important;
+  border-top: none !important;
+  border-bottom: 1px solid #ffcd00 !important;
+}
+
+#header .logo {
+  float: left;
+  height: auto;
+  width: 300px;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+header img {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 300px;
+  height: auto;
+}
+
+#header > .row {
+  height: inherit !important;
+  padding-top: 0em !important;
+  border-bottom: 0.5rem solid #ffcd00 !important;
+}
+
+a {
+  color: #1263bd;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1263bd;
+  text-decoration: none;
+}
+
+.login .btn.btn-primary {
+  background-color: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+.login .btn.btn-primary:hover {
+  background-color: #888888;
+  border-color: #888888;
+  color: #ffffff;
+}
+
+#submit_search {
+  color: #fff;
+  background-color: #000000;
+  border-color: #000000;
+}
+
+#submit_search:hover {
+  color: #fff;
+  background-color: #888888;
+  border-color: #888888;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.btn-primary:hover {
+  color: #fff;
+  background-color: #888888;
+  border-color: #888888;
+}
+
+.more-facets .btn {
+  color: #000000;
+  border-color: #000000;
+}
+
+.search {
+  padding: 1rem;
+  padding-top: 1rem;
+  border: 1px dotted #ccc;
+  background-color: #eee;
+}
+
+.pagination > .active > a {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.page-item.active .page-link {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.page-link {
+  color: #000000;
+}
+
+/* Hide Container inventory and digital materials tabs */
+#tabs
+  li:has(
+    > a[href*="/resources/"]:not([href*="/collection_organization"]):not(
+        [href*="/inventory"]
+      ):not([href*="/digitized"])
+  ),
+#tabs li:has(> a[href*="/inventory"]),
+#tabs li:has(> a[href*="/digitized"]) {
+  display: none;
+}
+
+.tabbing.nav-pills > li > a.active {
+  background-color: #333333;
+  display: none;
+}
+
+.tabbing.nav-pills > li > a {
+  background-color: #000000;
+}
+
+.tabbing.nav-pills > li > a:hover {
+  background-color: #888888;
+}
+
+.record-type-badge.resource,
+.record-type-badge.digital_object,
+.record-type-badge.classification,
+.record-type-badge.subject,
+.record-type-badge.accession,
+.record-type-badge.agent,
+.record-type-badge.repository {
+  color: #000000;
+  border-color: #000000;
+}
+
+.record-type-badge.repository.home {
+  color: #1263bd;
+  border-color: #1263bd;
+}
+
+/* Swap filter sidebar to left, results to right */
+/* Make the row a flex container */
+#content .row:has(#filter-sidebar) {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Pull the filter sidebar to the left */
+#filter-sidebar {
+  order: -1;
+}
+
+#repository-facet {
+  display: none;
+}
+
+#language-facet {
+  display: none;
+}
+
+.identifier {
+  display: none;
+}
+
+.result_context {
+  display: none;
+}
+
+.result_identifier {
+  display: none;
+}
+
+/* Moma header and nav styles */
+#header .row {
+  display: flex;
+  align-items: stretch;
+}
+
+.moma-nav__links {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+}
+
+.moma-nav__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 28px;
+  min-width: 120px;
+  border-left: 1px solid #cfcfcf;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a1a;
+  text-decoration: none;
+  line-height: 1.25;
+}
+
+.moma-nav__link:hover {
+  background-color: #f0f0f0;
+}
+
+.moma-nav__link:last-child {
+  border-right: 1px solid #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  #header .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .moma-nav__links {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .moma-nav__link {
+    border-left: none;
+    border-top: 1px solid #cfcfcf;
+    min-width: 0;
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  .moma-nav__link:last-child {
+    border-right: none;
+    border-bottom: 1px solid #cfcfcf;
+  }
+}
+
+/* Hide dates archival objects */
+.row.administrative_notes {
+  display: none;
+}

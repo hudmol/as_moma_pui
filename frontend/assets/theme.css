@@ -1,0 +1,28 @@
+body {
+  background:  repeat top left;
+  background-size: contain;
+}
+
+header img {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+header + .content-pane { margin-top: ; }
+
+header { background-color:  }
+
+/* remove staff ui inset appearance of header */
+body > div.container-fluid:first-child {
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+header img {
+  margin-left: 2rem;
+}
+
+header {
+  margin-left: -15px;
+  margin-right: -15px;
+}

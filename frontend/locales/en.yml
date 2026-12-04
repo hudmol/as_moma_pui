@@ -1,0 +1,8 @@
+en:
+  welcome:
+    heading: ""
+    message: ""
+    message_logged_in: ""
+
+  navbar:
+    brand: "MoMA Archives"

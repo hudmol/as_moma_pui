@@ -1,0 +1,38 @@
+en:
+  'Browse:': 'Browse'
+  Home: 'Home'
+
+  brand:
+    title: "MoMA Archives"
+    welcome_head: ""
+    welcome_message: ""
+    welcome_search_label: ""
+
+  repository:
+    _plural: "Repositories"
+
+  resource:
+    _plural: "Collections"
+
+  digital_object:
+    _plural: "Digital Objects"
+
+  accession:
+    _plural: "Accessions"
+
+  subject:
+    _plural: "Subjects"
+
+  agent:
+    _singular: "Names"
+    _plural: "Names"
+
+  pui_agent:
+    _plural: "Names"
+    _singular: "Names"
+
+  classification:
+    _plural: "Classifications"
+
+  unprocessed:
+    "Accessions"
