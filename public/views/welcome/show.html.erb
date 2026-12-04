@@ -45,13 +45,17 @@
 
 <div class="row">
   <div class="col-sm-6">
-    <div>
-      <%== @public_content['home_page_left'].content %>
-    </div>
+    <% if @public_content['home_page_left'].publish %>
+      <div>
+        <%== @public_content['home_page_left'].content %>
+      </div>
+    <% end %>
   </div>
   <div class="col-sm-6">
-    <div>
-      <%== @public_content['home_page_right'].content %>
-    </div>
+    <% if @public_content['home_page_right'].publish %>
+      <div>
+        <%== @public_content['home_page_right'].content %>
+      </div>
+    <% end %>
   </div>
 </div>
