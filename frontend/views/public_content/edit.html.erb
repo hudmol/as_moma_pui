@@ -8,7 +8,7 @@
 
       <div class="col-md-9">
         <div class="record-pane">
-          <h3><%= @public_content.key %> <span class="badge badge-info badge"><%= I18n.t("public_content._singular") %></span></h3>
+          <h3><%= I18n.t('public_content.' + @public_content.key) %> <span class="badge badge-info badge"><%= I18n.t("public_content._singular") %></span></h3>
           <%= render_aspace_partial :partial => "public_content/template", :locals => {:form => form} %>
         </div>
       </div>
