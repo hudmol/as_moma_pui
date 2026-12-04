@@ -1,0 +1,45 @@
+<%= setup_context(:title => I18n.t("public_content._plural")) %>
+
+<div class="d-flex">
+  <div class="col-md-3">
+    <div class="sidebar">
+    </div>
+  </div>
+  <div class="col-md-9">
+    <% if user_can?('update_accession_record') %>
+      <div class="record-toolbar">
+        <div class="btn-group float-right">
+        </div>
+        <br style="clear:both" />
+      </div>
+    <% end %>
+    <div class="record-pane">
+      <h2><%= I18n.t("public_content._plural") %></h2>
+
+      <table class="table table-striped table-bordered table-hover">
+        <thead>
+          <tr>
+            <th class="col"><%= I18n.t('public_content.key') %></th>
+            <th class="col"></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <% @all_public_content.each do |public_content| %>
+            <tr>
+              <td><%= public_content['key'] %></td>
+
+              <td class="table-record-actions">
+                <div class="btn-group">
+                  <%= link_to I18n.t("actions.edit"), {:controller => :resolver, :action => :resolve_edit, :uri => public_content['uri']}, :class => "btn btn-sm btn-primary" %>
+                </div>
+              </td>
+
+            </tr>
+          <% end %>
+        <tbody>
+      </table>
+
+    </div>
+  </div>
+</div>

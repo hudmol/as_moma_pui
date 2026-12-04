@@ -2,3 +2,24 @@
 <link rel="shortcut icon" type="image/x-icon" href="<%= AppConfig[:frontend_proxy_prefix] %>assets/moma.ico" />
 <link rel="stylesheet" type="text/css" href="<%= AppConfig[:frontend_proxy_prefix] %>assets/theme.css">
 <link rel="stylesheet" type="text/css" href="<%= AppConfig[:frontend_proxy_prefix] %>assets/moma.css" />
+<script type="text/template" id="publicContentTemplate">
+  <%= link_to "Manage Public Content", {:controller => :public_content, :action => :index}, :class => 'dropdown-item' %>
+</script>
+
+<script>
+    // put link in the System menu
+    $(function() {
+      var setupButton = function(templ, divider) {
+        if (divider) {
+          $('.system-menu .dropdown-menu').append($('<li class="dropdown-divider" />'));
+        }
+        $but = $(AS.renderTemplate(templ));
+        $('.system-menu .dropdown-menu').append($('<li />').append($but));
+        $('.system-menu').show();
+      };
+
+      <% if user_can?('administer_system') %>
+        setupButton("publicContentTemplate", true);
+      <% end %>
+    });
+</script>

@@ -6,3 +6,9 @@ en:
 
   navbar:
     brand: "MoMA Archives"
+
+  public_content:
+    _plural: Public Content
+    _singular: Public Content
+    key: Key
+    content: Content
