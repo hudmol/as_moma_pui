@@ -7,6 +7,7 @@
     "properties" => {
       "uri" => {"type" => "string", "required" => false},
       "key" => {"type" => "string", "ifmissing" => "error"},
+      "publish" => {"type" => "boolean"},
       "content" => {"type" => "string"}
     }
   }

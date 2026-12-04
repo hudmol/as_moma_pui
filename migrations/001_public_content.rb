@@ -8,6 +8,7 @@ Sequel.migration do
       String :key, :null => false
       TextBlobField :content, :null => true
       Integer :lock_version, :default => 0, :null => false
+      Integer :publish
       apply_mtime_columns
     end
 
