@@ -262,3 +262,10 @@ a:hover {
 .row.administrative_notes {
   display: none;
 }
+
+.home-page-content {
+  padding: 1rem;
+  padding-top: 1rem;
+  border: 1px dotted #ccc;
+  background-color: #eee;
+}
