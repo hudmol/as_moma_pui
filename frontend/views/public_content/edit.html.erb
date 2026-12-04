@@ -1,0 +1,17 @@
+<%= setup_context(:object => @public_content, :title => @public_content.key, :controller => 'public_content') %>
+
+<%= form_for @public_content, :as => "public_content", :url => {:action => :update}, :html => {:class => 'form-horizontal aspace-record-form', :id => "public_content_form"}.merge(update_monitor_params(@public_content)) do |f| %>
+  <%= form_context :public_content, @public_content do |form| %>
+    <div class="d-flex">
+      <div class="col-md-3">
+      </div>
+
+      <div class="col-md-9">
+        <div class="record-pane">
+          <h3><%= @public_content.key %> <span class="badge badge-info badge"><%= I18n.t("public_content._singular") %></span></h3>
+          <%= render_aspace_partial :partial => "public_content/template", :locals => {:form => form} %>
+        </div>
+      </div>
+    </div>
+  <% end %>
+<% end %>

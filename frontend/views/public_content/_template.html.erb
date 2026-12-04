@@ -1,0 +1,12 @@
+<%= render_aspace_partial :partial => "shared/form_messages", :locals => {:object => @public_content, :form => form} %>
+
+<% define_template "public_content", jsonmodel_definition(:public_content) do |form| %>
+  <div class="subrecord-form-fields">
+    <%= form.hidden_input "key" %>
+    <%= form.label_and_readonly "key" %>
+    <%= form.label_and_boolean "publish" %>
+    <%= form.label_and_textfield "content" %>
+  </div>
+<% end %>
+
+<% form.emit_template("public_content") %>
