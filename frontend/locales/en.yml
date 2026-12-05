@@ -10,6 +10,9 @@ en:
   public_content:
     _plural: Public Content
     _singular: Public Content
+    _frontend:
+      messages:
+        updated: Public Content Updated
     key: Content Area
     publish: Published?
     length: Content Length

@@ -1,0 +1,11 @@
+<section class="d-flex flex-column">
+  <div class="d-flex align-items-center gap-x-2 record-toolbar" role="toolbar">
+
+    <% if user_can?('administer_system') %>
+      <div class="save-changes">
+        <button type="submit" class="btn btn-primary btn-sm"><%= t("actions.save_prefix") %></button>
+      </div>
+    <% end %>
+
+  </div>
+</section>

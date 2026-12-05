@@ -3,6 +3,7 @@ ArchivesSpace::Application.routes.draw do
     scope prefix do
       resources :public_content
       match('public_content/index' => 'public_content#index', :via => [:get])
+      match('public_content/:id' => 'public_content#update', :via => [:post])
     end
   end
 end
