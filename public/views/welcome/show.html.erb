@@ -44,14 +44,14 @@
 </div>
 
 <div class="row">
-  <div class="col-sm-6">
+  <div class="col-sm-<%= @public_content['home_page_left'].width %>">
     <% if @public_content['home_page_left'].publish %>
       <div class="public-content">
         <%== @public_content['home_page_left'].content %>
       </div>
     <% end %>
   </div>
-  <div class="col-sm-6">
+  <div class="col-sm-<%= @public_content['home_page_right'].width %>">
     <% if @public_content['home_page_right'].publish %>
       <div class="public-content">
         <%== @public_content['home_page_right'].content %>

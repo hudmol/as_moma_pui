@@ -1,6 +1,9 @@
 <script>
   function refreshContentPreview() {
-    document.querySelector('#content-preview-pane').innerHTML = document.querySelector('#public_content_content_').value;
+    const pane = document.querySelector('#content-preview-pane');
+    pane.innerHTML = document.querySelector('#public_content_content_').value;
+    pane.classList.remove([...pane.classList].find(cls => cls.startsWith('col-')));
+    pane.classList.add('col-md-' + document.querySelector('#public_content_width_').value);
   }
 </script>
 
@@ -38,7 +41,7 @@
       <div>&nbsp;</div>
 
       <div>
-        <div id="content-preview-pane" class="public-content col-md-6">
+        <div id="content-preview-pane" class="public-content col-md-<%= @public_content.width %>">
           <%== @public_content.content %>
         </div>
       </div>

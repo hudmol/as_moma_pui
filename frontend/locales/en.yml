@@ -16,6 +16,7 @@ en:
     key: Content Area
     publish: Published?
     length: Content Length
+    width: Width (1-12)
     content: Content
     home_page_left: Left side of home page
     home_page_right: Right side of home page
