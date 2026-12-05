@@ -51,6 +51,13 @@
       </div>
     <% end %>
   </div>
+
+  <% spacerWidth = 12 - @public_content['home_page_left'].width - @public_content['home_page_right'].width %>
+
+  <% if spacerWidth > 0 %>
+    <div class="col-sm-<%= spacerWidth %>"></div>
+  <% end %>
+
   <div class="col-sm-<%= @public_content['home_page_right'].width %>">
     <% if @public_content['home_page_right'].publish %>
       <div class="public-content">
