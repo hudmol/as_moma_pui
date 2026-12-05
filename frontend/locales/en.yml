@@ -20,3 +20,6 @@ en:
     content: Content
     home_page_left: Left side of home page
     home_page_right: Right side of home page
+
+  validation_errors:
+    combined_width_of_home_page_left_and_home_page_right_cannot_exceed_12: Combined width of home page content areas cannot exceed 12
