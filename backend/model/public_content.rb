@@ -1,3 +1,5 @@
+require 'nokogiri'
+
 class PublicContent < Sequel::Model(:public_content)
   include ASModel
   include Publishable
@@ -24,7 +26,10 @@ class PublicContent < Sequel::Model(:public_content)
       end
     end
 
-    # FIXME: validate HTML in content?
+    parsed_content = Nokogiri::XML.fragment(self[:content])
 
+    unless parsed_content.errors.empty?
+      errors.add(:content, "Content is not valid HTML")
+    end
   end
 end
