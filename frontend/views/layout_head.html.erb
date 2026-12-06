@@ -10,15 +10,18 @@
     // put link in the System menu
     $(function() {
       var setupButton = function(templ, divider) {
-        if (divider) {
-          $('.system-menu .dropdown-menu').append($('<li class="dropdown-divider" />'));
-        }
         $but = $(AS.renderTemplate(templ));
-        $('.system-menu .dropdown-menu').append($('<li />').append($but));
+        const lastDivider = $('.system-menu .dropdown-menu .dropdown-divider').last();
+
+        if (divider) {
+            lastDivider.before($('<li class="dropdown-divider" />'));
+        }
+
+        lastDivider.before($('<li />').append($but));
         $('.system-menu').show();
       };
 
-      <% if user_can?('administer_system') %>
+      <% if user_can?('manage_repository') %>
         setupButton("publicContentTemplate", true);
       <% end %>
     });
