@@ -1,6 +1,6 @@
 class PublicContentController < ApplicationController
 
-  set_access_control  "administer_system" => [:edit, :update],
+  set_access_control  "manage_repository" => [:edit, :update],
                       "view_repository" => [:index, :show]
 
   def index
