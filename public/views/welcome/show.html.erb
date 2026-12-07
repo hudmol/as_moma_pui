@@ -66,3 +66,22 @@
     <% end %>
   </div>
 </div>
+
+<% if @classification_data && !@classification_data.empty? %>
+<div class="row">
+  <div class="col-sm-12">
+    <% @classification_data.keys.sort.each do |classification| %>
+      <h3><%= classification %></h3>
+      <ul>
+        <% @classification_data[classification].sort{|a,b| a[:title] <=> b[:title]}.each do |resource| %>
+          <li>
+            <a href="<%= PrefixHelper.app_prefix(resource[:uri]) %>">
+              <%= resource[:title] %>
+            </a>
+          </li>
+        <% end %>
+      </ul>
+    <% end %>
+  </div>
+</div>
+<% end %>

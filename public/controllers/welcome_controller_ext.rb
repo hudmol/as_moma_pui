@@ -6,6 +6,8 @@ class WelcomeController < ApplicationController
     all = JSONModel(:public_content).all
     @public_content = all.map{|obj| obj.key}.zip(all).to_h
 
+    @classification_data = archivesspace.resources_by_classification
+
     render
   end
 end
