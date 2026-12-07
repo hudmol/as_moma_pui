@@ -349,7 +349,6 @@ a:hover {
 .finding-aid-wrapper {
   display: flex;
   gap: 2em;
-  margin-top: 1em;
 }
 
 .finding-aid-nav {
@@ -601,6 +600,10 @@ header img {
 main#content:has(> nav > *) {
   margin-top: 0 !important;
   padding-top: 0 !important;
+}
+
+main#content > nav {
+  margin-bottom: 1rem;
 }
 
 ul.breadcrumb {
