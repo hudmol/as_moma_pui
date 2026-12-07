@@ -1,30 +1,70 @@
+/* ********************************************************** */
+/*                         MoMA Fonts                         */
+/* ********************************************************** */
 @font-face {
-  font-family: "Mallory";
-  src: url("/assets/MoMA Sans-Bold.otf") format("otf");
-  font-weight: bold;
+  font-family: 'MoMA Sans-Bold';
+  src: url('fonts/MoMA Sans-Bold.woff2') format('woff2'),
+  url('fonts/MoMA Sans-Bold.otf') format('opentype');
+  font-weight: 500;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: "Mallory";
-  src: url("/assets/MoMA Sans-Regular.otf") format("otf");
-  font-weight: normal;
+  font-family: 'MoMA Sans-Bold Italic';
+  src: url('fonts/MoMA Sans-Bold Italic.woff2') format('woff2'),
+  url('fonts/MoMA Sans-Bold Italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MoMA Sans-Regular';
+  src: url('fonts/MoMA Sans-Regular.woff2') format('woff2'),
+  url('fonts/MoMA Sans-Regular.otf') format('opentype');
+  font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5 {
-  color: #000000;
-  font-family: "MoMA Sans", sans-serif;
-  font-weight: bold;
+@font-face {
+  font-family: 'MoMA Sans-Regular Italic';
+  src: url('fonts/MoMA Sans-Regular Italic.woff2') format('woff2'),
+  url('fonts/MoMA Sans-Regular Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
 }
 
-body {
-  font-family: "MoMA Sans", sans-serif;
+* {
+  font-family: 'MoMA Sans-Regular', sans-serif;
 }
+
+b, strong, h1, h2, h3, h4, h5, h6, th, .h1, .h2, .h3, .h4, .h5, .h6, .site-title,
+.inline-label, span.head, .record-type-badge, .identifier .id-label {
+  font-family: 'MoMA Sans-Bold', sans-serif;
+}
+
+i, em {
+  font-family: "MoMA Sans-Regular Italic", sans-serif;
+}
+
+b i, i b, b em, em b, strong i, i strong, strong em, em strong,
+h1 i, h1 em, h2 i, h2 em, h3 i, h3 em, h4 i, h4 em, h5 i, h5 em, h6 em, h6 i,
+th i, th em, .h1 i, .h1 em, .h2 i, .h2 em, .h3 i, .h3 em, .h4 i, .h4 em, .h5 i,
+.h5 em, .h6 i, .h6 em, .site-title i, .site-title em, .inline-label i, .inline-label em,
+span.head i, span.head em {
+  font-family: "MoMA Sans-Bold Italic", sans-serif;
+}
+
+.external-digital-object__content-btn {
+  font-family: 'MoMA Sans-Regular', sans-serif;
+}
+
+/* ********************************************************** */
+/*                    Lyrasis Styles                          */
+/* ********************************************************** */
 
 .top-bar {
   background: #ffffff !important;
@@ -127,7 +167,7 @@ a:hover {
 
 /* Hide Container inventory and digital materials tabs */
 #tabs
-  li:has(
+li:has(
     > a[href*="/resources/"]:not([href*="/collection_organization"]):not(
         [href*="/inventory"]
       ):not([href*="/digitized"])
@@ -268,4 +308,303 @@ a:hover {
   padding-top: 1rem;
   border: 1px dotted #ccc;
   background-color: #eee;
+}
+
+/* ********************************************************** */
+/*                  General Color Overrides                   */
+/* ********************************************************** */
+
+
+h1, h2, h3, h4, h5, h6 {
+  color: #000000;
+}
+
+a {
+  color: #1263bd;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1263bd;
+  text-decoration: none;
+}
+
+
+/* ********************************************************** */
+/*                       Sidebar Order                        */
+/* ********************************************************** */
+#filter-sidebar {
+  order: 0;
+}
+
+.col-sm-9:has(+ #filter-sidebar) {
+  order: 1;
+}
+
+
+/* ********************************************************** */
+/*                    Finding Aid Business                    */
+/* ********************************************************** */
+
+.finding-aid-wrapper {
+  display: flex;
+  gap: 2em;
+  margin-top: 1em;
+}
+
+.finding-aid-nav {
+  flex: 1;
+  flex-direction: column;
+  white-space: nowrap;
+  overflow-x: hidden;
+  position: sticky;
+  top: 5vh;
+  align-self: start;
+}
+
+.finding-aid-nav-inner {
+  height: 90vh;
+  overflow: auto;
+  padding: 5px;
+  border: 2px solid #efefef;
+}
+
+.finding-aid {
+  flex: 3;
+  flex-direction: column;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.finding-aid .fa-series {
+  margin: 36px 0 12px;
+}
+
+.finding-aid .fa-item {
+  display: flex;
+  gap: 12px;
+}
+
+.finding-aid .fa-item .item-id {
+  flex: 0 100px;
+}
+
+.finding-aid .fa-item .item-body {
+  flex: 1 1;
+}
+
+.finding-aid dl {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 0.75rem;
+}
+
+.finding-aid dt {
+  flex: 0 0 20%;
+}
+
+.finding-aid dd {
+  flex: 0 0 80%;
+  margin: 0;
+}
+
+.finding-aid .moma-item {
+  margin-bottom: 1em;
+}
+
+.finding-aid .item-note > *:last-child {
+  margin-bottom: 0;
+}
+
+.finding-aid .badge-and-identifier {
+  display: none;
+}
+
+.finding-aid #info_row .information {
+  display: flex;
+  gap: 1em;
+}
+
+.finding-aid #info_row .information h1 {
+  flex: 1 1;
+}
+
+
+@media (max-width: 768px) {
+  .finding-aid-wrapper {
+    flex-direction: column;
+  }
+
+  .finding-aid-nav {
+    position: static;
+    top: auto;
+  }
+
+  .finding-aid-nav-inner {
+    height: auto;
+  }
+}
+
+
+
+/* ********************************************************** */
+/*                          Actions                           */
+/* ********************************************************** */
+
+
+.page_actions button {
+  font-size: 0;
+}
+
+.page_actions button br {
+  display: none;
+}
+
+.page_actions button i {
+  font-size: 2.4rem;
+}
+
+/* ********************************************************** */
+/*                       Header Styles                        */
+/* ********************************************************** */
+
+
+#header .logo {
+  float: left;
+  height: auto;
+  width: 300px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+header img {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 300px;
+  height: auto;
+}
+
+#header > .row {
+  height: inherit !important;
+  padding-top: 0em !important;
+  border-bottom: 0.5rem solid #ffcd00 !important;
+}
+
+#header .row {
+  display: flex;
+  align-items: stretch;
+}
+
+.moma-nav__links {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+}
+
+.moma-nav__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px 28px;
+  min-width: 120px;
+  border-left: 1px solid #cfcfcf;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a1a;
+  text-decoration: none;
+  line-height: 1.25;
+}
+
+.moma-nav__link:hover {
+  background-color: #f0f0f0;
+  text-decoration: none;
+}
+
+.moma-nav__link:last-child {
+  border-right: 1px solid #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  #header .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .moma-nav__links {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .moma-nav__link {
+    border-left: none;
+    border-top: 1px solid #cfcfcf;
+    min-width: 0;
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  .moma-nav__link:last-child {
+    border-right: none;
+    border-bottom: 1px solid #cfcfcf;
+  }
+}
+
+#navigation .browse-dropdown-menu a {
+  display: block;
+  padding: 8px 16px;
+  color: #1a1a1a !important;
+  text-decoration: none;
+}
+
+.browse-dropdown-menu a:hover {
+  background-color: #f0f0f0;
+}
+
+.browse-button i {
+  font-size: 12px;
+  margin-left: 6px;
+  vertical-align: text-top;
+}
+
+.navbar-form {
+  display: flex;
+  padding: 8px 0;
+}
+
+.navbar-search-form .form-control {
+  min-width: 320px;
+}
+
+.navbar-search-form .fa.fa-search {
+  color: #FFFFFF;
+}
+
+.nav-search-form {
+  margin-left: 20px;
+}
+
+@media (max-width: 768px) {
+  .browse-dropdown-menu {
+    display: block !important;
+  }
+}
+
+/* ********************************************************** */
+/*                       Breadcrumb                           */
+/* ********************************************************** */
+main#content:has(> nav > *) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+ul.breadcrumb {
+  padding: 0.75rem 40px;
+  margin: 0 -40px;
+  border-radius: 0;
 }
