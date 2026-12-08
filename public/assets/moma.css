@@ -368,7 +368,8 @@ a:hover {
   align-self: start;
 
   padding: 5px;
-  border: 2px solid #efefef;
+  border: 1px solid #ccc;
+  border-radius: var(--bs-border-radius);
 }
 
 .finding-aid-nav-inner {
