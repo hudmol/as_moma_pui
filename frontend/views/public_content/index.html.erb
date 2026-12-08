@@ -30,7 +30,7 @@
           <% @all_public_content.each do |public_content| %>
             <tr>
               <td><%= I18n.t('public_content.' + public_content.key) %></td>
-              <td><%= public_content.content.bytesize %> bytes</td>
+              <td><%= (public_content.content || '').bytesize %> bytes</td>
               <td><%= I18n.t('boolean.' + public_content.publish.to_s) %></td>
 
               <td class="table-record-actions">

@@ -329,6 +329,13 @@ a:hover {
   text-decoration: none;
 }
 
+/* ********************************************************** */
+/*                   Homepage Overrides                       */
+/* ********************************************************** */
+
+#content > .search {
+  display: none;
+}
 
 /* ********************************************************** */
 /*                       Sidebar Order                        */
@@ -576,8 +583,14 @@ header img {
   padding: 8px 0;
 }
 
+.navbar-nav {
+  width: 100%;
+}
+
 .navbar-search-form .form-control {
   min-width: 320px;
+  width: 50%;
+  max-width: 600px;
 }
 
 .navbar-search-form .fa.fa-search {
@@ -586,11 +599,26 @@ header img {
 
 .nav-search-form {
   margin-left: 20px;
+  flex-grow: 1;
+}
+
+.mobile-search {
+  display: none;
 }
 
 @media (max-width: 768px) {
   .browse-dropdown-menu {
     display: block !important;
+  }
+
+  .mobile-search {
+    display: block;
+    background: #eee;
+    padding: 0 12px;
+  }
+
+  .mobile-search .fa.fa-search {
+    color: #000;
   }
 }
 

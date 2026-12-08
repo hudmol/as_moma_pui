@@ -141,6 +141,11 @@
     navItem.classList.add("nav-item", "nav-search-form");
     navItem.appendChild(searchForm);
     navbar.appendChild(navItem);
+
+    const mobileSearch = document.createElement('div');
+    mobileSearch.classList.add('mobile-search');
+    mobileSearch.appendChild(searchForm.cloneNode(true));
+    document.querySelector('#navigation').after(mobileSearch);
   }
 
   function repositionBreadcrumb() {
