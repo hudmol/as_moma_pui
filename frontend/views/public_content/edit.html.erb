@@ -22,6 +22,12 @@
         <div class="record-pane">
           <h3><%= I18n.t('public_content.' + @public_content.key) %> <span class="badge badge-info badge"><%= I18n.t("public_content._singular") %></span></h3>
           <%= render_aspace_partial :partial => "public_content/template", :locals => {:form => form} %>
+
+          <div class="form-group w-100 row">
+            <div class="offset-md-2 col-md-9">
+              <button type="submit" class="btn btn-primary btn-sm"><%= t("actions.save_prefix") %></button>
+            </div>
+          </div>
         </div>
       </div>
 
