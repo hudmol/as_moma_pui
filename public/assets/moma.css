@@ -364,15 +364,16 @@ a:hover {
   white-space: nowrap;
   overflow-x: hidden;
   position: sticky;
-  top: 5vh;
+  top: 2vh;
   align-self: start;
+
+  padding: 5px;
+  border: 2px solid #efefef;
 }
 
 .finding-aid-nav-inner {
   height: 90vh;
   overflow: auto;
-  padding: 5px;
-  border: 2px solid #efefef;
 }
 
 .finding-aid {
@@ -456,6 +457,17 @@ a:hover {
   }
 }
 
+.finding-aid-filters {
+  padding: 0 16px 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px dotted #DDD;
+}
+
+.finding-aid-filters label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
 
 
 /* ********************************************************** */
