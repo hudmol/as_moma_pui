@@ -611,10 +611,18 @@ header img {
     display: block !important;
   }
 
+  .navbar-nav .nav-search-form {
+    display: none;
+  }
+
   .mobile-search {
     display: block;
     background: #eee;
     padding: 0 12px;
+  }
+
+  .mobile-search .navbar-search-form .form-control {
+    width: 100%;
   }
 
   .mobile-search .fa.fa-search {
