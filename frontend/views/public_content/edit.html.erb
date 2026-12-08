@@ -29,22 +29,22 @@
   <% end %>
 <% end %>
 
-<div>&nbsp;</div>
+<link rel="stylesheet" type="text/css" href="<%= AppConfig[:frontend_proxy_prefix] %>assets/quill.snow.css" />
+<style>
+  /* Reset the heading styles in the Quill editor */
+  #editor .ql-editor h1, #editor .ql-editor h2, #editor .ql-editor h3, #editor .ql-editor h4, #editor .ql-editor h5, #editor .ql-editor h6 {
+      all: revert;
+  }
+</style>
+<script src="<%= AppConfig[:frontend_proxy_prefix] %>assets/quill.js"></script>
+<script>
+  const quill = new Quill('#editor', {
+    theme: 'snow'
+  });
 
-<div class="row">
-  <div class="col-md-12">
-    <div class="record-pane">
-      <h3>Content Preview</h3>
+  document.querySelector('#public_content_form').addEventListener('submit', function() {
+    document.querySelector('#public_content_content_').value = quill.getSemanticHTML().replace(/&nbsp;|\u00A0/g, " ");
 
-      <button id="content-preview-refresh-button" onclick="refreshContentPreview()" class="btn btn-sm btn-default">Refresh</button>
-
-      <div>&nbsp;</div>
-
-      <div>
-        <div id="content-preview-pane" class="public-content col-md-<%= @public_content.width %>">
-          <%== @public_content.content %>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+    return true;
+  });
+</script>

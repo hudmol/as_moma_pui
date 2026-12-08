@@ -6,7 +6,13 @@
     <%= form.label_and_readonly "key" %>
     <%= form.label_and_boolean "publish" %>
     <%= form.label_and_textfield "width" %>
-    <%= form.label_and_textarea "content" %>
+    <%= form.hidden_input "content" %>
+    <div class="form-group w-100 row">
+      <label class="col-sm-2  control-label text-right">Content</label>
+      <div class="col-md-9" style="display: flex;flex-direction: column;">
+        <div id="editor"><%== @public_content.content %></div>
+      </div>
+    </div>
   </div>
 <% end %>
 
