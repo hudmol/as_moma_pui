@@ -103,7 +103,7 @@
     const searchForm = document.createElement('form');
     searchForm.classList.add('navbar-form');
     searchForm.classList.add('navbar-search-form');
-    searchForm.setAttribute('action', '/search');
+    searchForm.setAttribute('action', APP_PATH + 'search');
     searchForm.setAttribute('method', 'get');
 
     const searchInput = document.createElement('input');
