@@ -14,7 +14,7 @@
     // homeMenuItem.appendChild(homeLink);
     // navbar.insertBefore(homeMenuItem, navbar.firstChild);
 
-    const browseMenuItem = navbar.querySelector('li a[href="/#"]');
+    const browseMenuItem = navbar.querySelector(`li a[href="${APP_PATH}#"]`);
 
     const browseDropdown = document.createElement('ul');
     browseDropdown.classList.add('dropdown-menu');
