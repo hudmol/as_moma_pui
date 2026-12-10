@@ -490,15 +490,15 @@ a:hover {
 /* ********************************************************** */
 
 
-.page_actions button {
+.page_actions .btn {
   font-size: 0;
 }
 
-.page_actions button br {
+.page_actions .btn br {
   display: none;
 }
 
-.page_actions button i {
+.page_actions .btn i {
   font-size: 2.4rem;
 }
 
